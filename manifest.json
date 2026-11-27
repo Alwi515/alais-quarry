@@ -1,0 +1,27 @@
+{
+  "name": "صندوق مشروع العيص المحجر القديم",
+  "short_name": "صندوق العيص",
+  "description": "نظام محاسبة وإقفال الصندوق اليومي لمشروع العيص المحجر القديم — يعمل بدون إنترنت",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F3F6F6",
+  "theme_color": "#1F3A3D",
+  "dir": "rtl",
+  "lang": "ar",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
